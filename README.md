@@ -161,7 +161,7 @@ Environment variables:
 |----------|---------|-------------|
 | `BRIDGE_PORT` | `3477` | Server port |
 | `BRIDGE_HOST` | `localhost` | Bind host |
-| `CLAUDE_PATH` | `/Users/kenzebra/.local/bin/claude` | Path to Claude CLI |
+| `CLAUDE_PATH` | `~/.local/bin/claude` | Path to Claude CLI |
 | `AUTO_APPROVE` | `true` | Auto-approve tool requests |
 | `DEFAULT_CWD` | `process.cwd()` | Default working directory |
 | `LOG_DIR` | `./logs` | NDJSON log directory |

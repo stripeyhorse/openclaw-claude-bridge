@@ -9,7 +9,7 @@ export const config = {
   host: process.env.BRIDGE_HOST || "0.0.0.0",
 
   /** Path to Claude Code CLI */
-  claudePath: process.env.CLAUDE_PATH || "/Users/kenzebra/.local/bin/claude",
+  claudePath: process.env.CLAUDE_PATH || "~/.local/bin/claude",
 
   /** Auto-approve tool use requests (set false for manual approval) */
   autoApproveTools: process.env.AUTO_APPROVE !== "false",
